@@ -53,6 +53,7 @@ The application allows users to record student marks, calculate total marks, ave
 🏆 Analyze Performance
           ↓
 📋 Display Result
+
 📊 Grade Calculations
 ➕ Total Marks
 Total Marks = Sum of all Subject Marks
@@ -64,9 +65,8 @@ Percentage = (Total Marks / Maximum Marks) × 100
 
 💻 Sample Output
 
-╔══════════════════════════════════════╗
+
 ║       🎓 STUDENT GRADE TRACKER       ║
-╚══════════════════════════════════════╝
 
 👤 Student Name : Meghana
 
