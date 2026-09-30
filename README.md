@@ -24,6 +24,8 @@ The application allows users to record student marks, calculate total marks, ave
 🔢 Arrays
 🧩 Object-Oriented Programming
 ⌨️ Scanner
+
+
 🧠 Concepts Implemented
 
 🔹 Classes & Objects
@@ -37,6 +39,7 @@ The application allows users to record student marks, calculate total marks, ave
 🔹 Problem Solving
 
 ⚙️ How It Works
+
 👤 Enter Student Details
           ↓
 📝 Enter Subject Marks
@@ -57,7 +60,10 @@ Total Marks = Sum of all Subject Marks
 Average = Total Marks / Number of Subjects
 📈 Percentage
 Percentage = (Total Marks / Maximum Marks) × 100
+
+
 💻 Sample Output
+
 ╔══════════════════════════════════════╗
 ║       🎓 STUDENT GRADE TRACKER       ║
 ╚══════════════════════════════════════╝
@@ -120,6 +126,7 @@ Through this project, I gained practical experience in:
 
 
 ⭐ Project Highlights
+
 ☕ Java
    ↓
 🧩 OOP
